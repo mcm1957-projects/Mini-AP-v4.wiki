@@ -11,5 +11,6 @@ For tips, documentation, and contributions to the software, go to the [OpenEpape
 
 ## Usage
 
+- [[Connecting the flasher cable|connecting]]
 - [[How to flash M2 tags|m2-flashing]] (ZBS243 based)
 - [[How to flash M3 tags|m3-flashing]] (nRF based)
