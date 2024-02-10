@@ -62,6 +62,8 @@ or
 
 After connecting, the display on the AP shows the assigned IP address. Visit the ip-address using your browser to go to the main interface for managing the Access Point. It will say 'failed' because the ESP32-C6 is not flashed yet. Click the 'settings' tag (gear icon), 'update', 'update ESP32-C6'. The firmware will be downloaded and flashed to the ESP32-C6. 
 
+If the flashing is unsuccessful because it cannot connect to the ESP32-C6, check your soldering of the C6 and S3, as there might be an open connection or a short. You can open the case without damaging it, using the two little slots at the short side of the case.
+
 <img src="https://github.com/nlimper/Mini-AP-v4/assets/4137036/6bac74c3-f102-4e44-b6c7-9d6abd397b6f">
 
 After that, your access point is ready to use. Congratulations!
