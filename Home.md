@@ -5,9 +5,9 @@ For tips, documentation, and contributions to the software, go to the [OpenEpape
 
 ## Build instructions
 
-- [[Mini AP v4|mini-ap-v4]]
-- [[Flasher cable|flasher-cable]]
-- [[Basic flasher|basic-flasher]]
+- [[Building the Mini AP v4]]
+- [[Building the Flasher cable]]
+- [[Building the Basic flasher]]
 
 ## Usage
 
