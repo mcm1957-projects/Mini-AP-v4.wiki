@@ -22,7 +22,7 @@ Same procedure for the ESP32-C6, which only has two sides.
 
 #### Flashing the firmware of the ESP32-S3
 
-Now, use metal tweezers to short the two pads of S3-IO0, **while connecting** the PCB with a USB-C cable to your computer. The ESP32-S3 will be in download mode. Visit <http://install.openepaperlink.de>, choose 'mini AP v4', connect, and choose the right COM-port. Then, click 'install'. The procedure will take a few minutes. If your browser complains about a non-responding web page, just click 'wait'.
+Now, use metal tweezers to short the two pads of S3-IO0, **while connecting** the PCB with a USB-C cable to your computer (this is only needed the first time you upload the firmware. After the firmware is successfully written once, you can always upload new firmware without using S3-IO0). The ESP32-S3 will be in download mode. Visit <http://install.openepaperlink.de>, choose 'mini AP v4', connect, and choose the right COM-port. Then, click 'install'. The procedure will take a few minutes. If your browser complains about a non-responding web page, just click 'wait'.
 
 <img src="https://github.com/nlimper/Mini-AP-v4/assets/4137036/f4dc9489-2bcf-4fdc-8281-3feb83204348" width="600">
 
