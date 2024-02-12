@@ -21,13 +21,15 @@ After flashing, disconnect the temporary wire again.
 
 Connect the AP with a USB cable to your computer again. Use one of two methods to enter WiFi credentials:
 
-- Connect to the 'OpenEpaperLink' WiFi SSID with your phone, and visit http://192.168.1.4/setup to enter your WiFi credentials . You will have to find out the ip-address of the flasher by looking in your DHCP server or do a network scan. Visit the ip-address using your browser to go to the main interface for managing the Access Point.
+- Connect to the 'OpenEpaperLink' WiFi SSID with your phone, and visit http://192.168.1.4/setup to enter your WiFi credentials . You will have to find out the ip-address of the flasher by looking in your DHCP server, do a network scan, or connect the serial terminal and look for the ip-address in the info during startup. Visit the ip-address using your browser to go to the main interface for managing the Access Point.
 
 or
 
 - Wait until the AP flashes Red, Yellow, Red. Visit http://install.openepaperlink.de/, choose 'Mini AP v4', connect. Choose 'connect to WiFi' menu option, and select your network and enter the credentials. If that succeeds, there will be an option 'visit device' which jumps to the assigned ip address. From there, you will find the main interface for managing the flasher.
 
 #### Finished!
+
+As a final step, you have to go to the config page (cogwheel icon) and click save (even if you don't change settings). The flasher icon will appear.
 
 Your flasher is ready to use. Congratulations!
 
