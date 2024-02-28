@@ -1,4 +1,4 @@
-After shipping out the first batch of the Mini AP v4, it turned out that some of the devices had a soldering defect. Although the AP's were tested during build time, the defects only show up after a few days of use. You can mainly recognise this because the AP will suddenly become unresponsive, or show a 'failed' state. Of course I'm very sorry for this.
+After shipping out the first batch of the Mini AP v4, it turned out that some of the devices have a soldering defect. Although the AP's were tested during build time, the defects only show up after a few days of use. You can mainly recognise this because the AP will suddenly become unresponsive, or show a 'failed' state. Of course I'm very sorry for this.
 
 To fix the issue, there are some possible solutions, to your choice:
 
