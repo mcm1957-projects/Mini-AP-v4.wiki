@@ -54,7 +54,7 @@ The case is a bit of a tight fit. Press down the corners one by one.
 
 Connect the AP with a USB cable to your computer. Use one of two methods to enter WiFi credentials:
 
-- Connect to the 'OpenEpaperLink' WiFi SSID with your phone, and visit http://192.168.1.4/setup to enter your WiFi credentials
+- Connect to the 'OpenEpaperLink' WiFi SSID with your phone, and visit http://192.168.4.1/setup to enter your WiFi credentials
 
 or
 
